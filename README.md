@@ -8,6 +8,11 @@ Samad Menu Collector یک Userscript برای سامانه [سماد](https://sa
 
 ---
 
+## 🖼️ شمای کلی برنامه
+![دکمه ظاهرشده در پایین سلف‌ها](screenshots/first-view-button.png)
+![نمای اصلی برنامه](screenshots/app-schema-before-process.png)
+![نتیجه نهایی پردازش و جدول غذاها](screenshots/final-result-fullmenu.png)
+  
 ## ✨ امکانات
 
 - دریافت منوی هفتگی سلف‌های قابل دسترس در حساب کاربری
@@ -99,9 +104,10 @@ Samad Menu Collector یک Userscript برای سامانه [سماد](https://sa
 ## 💬 گزارش مشکل و پیشنهاد
 
 اگر با مشکلی مواجه شدید یا پیشنهادی برای بهتر شدن برنامه دارید، می‌توانید از بخش Issues همین مخزن استفاده کنید:
-
 [ثبت مشکل یا پیشنهاد در GitHub](https://github.com/ammontazerion/Samad-Menu-Collector/issues)
+
+یا به حساب تلگرام من به نشانی [@ammontazerion](https://t.me/ammontazerion) مراجعه کنید.
 
 ---
 
-ساخته‌شده برای ساده‌تر کردن مشاهده منوی سلف‌ها ❤️
+ساخته‌شده با ❤️ توسط [امیرمحمد منتظریون](https://ammontazerion.ir)
